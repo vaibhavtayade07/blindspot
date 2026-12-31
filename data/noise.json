@@ -1,0 +1,158 @@
+[
+ {
+  "m": 0,
+  "missNight": 0,
+  "ours": {
+   "truth": 185,
+   "found": 109,
+   "false": 4,
+   "precision": 0.965,
+   "recall": 0.589,
+   "f1": 0.732,
+   "seeable": 110,
+   "recallSeen": 0.991,
+   "medianDelay": 126.8559929728508
+  },
+  "timeout": {
+   "truth": 185,
+   "found": 107,
+   "false": 20,
+   "precision": 0.843,
+   "recall": 0.578,
+   "f1": 0.686,
+   "seeable": 110,
+   "recallSeen": 0.973,
+   "medianDelay": 126.27010554075241
+  }
+ },
+ {
+  "m": 0.5,
+  "missNight": 0.11,
+  "ours": {
+   "truth": 185,
+   "found": 104,
+   "false": 4,
+   "precision": 0.963,
+   "recall": 0.562,
+   "f1": 0.71,
+   "seeable": 108,
+   "recallSeen": 0.963,
+   "medianDelay": 126.8559929728508
+  },
+  "timeout": {
+   "truth": 185,
+   "found": 104,
+   "false": 25,
+   "precision": 0.806,
+   "recall": 0.562,
+   "f1": 0.662,
+   "seeable": 108,
+   "recallSeen": 0.963,
+   "medianDelay": 125.11415213346481
+  }
+ },
+ {
+  "m": 1,
+  "missNight": 0.22,
+  "ours": {
+   "truth": 185,
+   "found": 98,
+   "false": 4,
+   "precision": 0.961,
+   "recall": 0.53,
+   "f1": 0.683,
+   "seeable": 106,
+   "recallSeen": 0.925,
+   "medianDelay": 149.63085174560547
+  },
+  "timeout": {
+   "truth": 185,
+   "found": 101,
+   "false": 28,
+   "precision": 0.783,
+   "recall": 0.546,
+   "f1": 0.643,
+   "seeable": 106,
+   "recallSeen": 0.953,
+   "medianDelay": 147.98347264528275
+  }
+ },
+ {
+  "m": 1.5,
+  "missNight": 0.33,
+  "ours": {
+   "truth": 185,
+   "found": 89,
+   "false": 2,
+   "precision": 0.978,
+   "recall": 0.481,
+   "f1": 0.645,
+   "seeable": 103,
+   "recallSeen": 0.864,
+   "medianDelay": 196.53345733880997
+  },
+  "timeout": {
+   "truth": 185,
+   "found": 99,
+   "false": 30,
+   "precision": 0.767,
+   "recall": 0.535,
+   "f1": 0.631,
+   "seeable": 103,
+   "recallSeen": 0.942,
+   "medianDelay": 153.02428513765335
+  }
+ },
+ {
+  "m": 2,
+  "missNight": 0.44,
+  "ours": {
+   "truth": 185,
+   "found": 75,
+   "false": 1,
+   "precision": 0.987,
+   "recall": 0.405,
+   "f1": 0.575,
+   "seeable": 97,
+   "recallSeen": 0.773,
+   "medianDelay": 229.14109468460083
+  },
+  "timeout": {
+   "truth": 185,
+   "found": 96,
+   "false": 24,
+   "precision": 0.8,
+   "recall": 0.519,
+   "f1": 0.63,
+   "seeable": 97,
+   "recallSeen": 0.969,
+   "medianDelay": 158.88511538505554
+  }
+ },
+ {
+  "m": 3,
+  "missNight": 0.66,
+  "ours": {
+   "truth": 185,
+   "found": 36,
+   "false": 0,
+   "precision": 1,
+   "recall": 0.195,
+   "f1": 0.326,
+   "seeable": 76,
+   "recallSeen": 0.474,
+   "medianDelay": 232.0160585641861
+  },
+  "timeout": {
+   "truth": 185,
+   "found": 67,
+   "false": 32,
+   "precision": 0.677,
+   "recall": 0.362,
+   "f1": 0.472,
+   "seeable": 76,
+   "recallSeen": 0.855,
+   "medianDelay": 221.14110976457596
+  }
+ }
+]

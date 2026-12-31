@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e1116">
+<title>Blindspot drone analyst</title>
+<meta name="description" content="A drone security analyst that knows when it wasn't looking.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0c0d'/%3E%3Crect x='9' y='9' width='14' height='14' fill='none' stroke='%23ff6b2c' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-C3Q8jI2h.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cma-L_rA.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#patrol" aria-label="Blindspot, go to the patrol view"><span class="mark" aria-hidden="true"></span><b>Blindspot</b></a>
+  <p>A drone security analyst that knows when it wasn't looking.</p>
+  <nav aria-label="Views"><a href="#patrol">Patrol</a><a href="#frames">Frames</a><a href="#ask">Ask</a><a href="#video">Real video</a><a href="#try">Try it</a><a href="#results">Results</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<p id="boot" role="status">Flying a full day of patrols in your browser…</p>
+<p id="say" class="sr" role="status"></p>
+
+<section id="v-patrol" hidden>
+  <h1 class="sr">Patrol</h1>
+  <dl id="kpi" class="kpi"></dl>
+  <div class="jump"><h2 id="jl">Jump to</h2><div id="moments" class="chips" role="group" aria-labelledby="jl"></div></div>
+  <div class="deck">
+    <div class="stage panel">
+      <canvas id="map" role="img" aria-label="Site plan. Dark areas have not been seen recently. The four figures above say the same in words."></canvas>
+      <div class="transport">
+        <button id="play" class="solid"><svg viewBox="0 0 16 16" aria-hidden="true"><path/></svg><span>Play</span></button><output id="now">00:00:00</output>
+        <label>Speed <select id="speed"><option value="10">10×</option><option value="60" selected>60×</option><option value="300">300×</option><option value="1200">1200×</option></select></label>
+        <div class="key"><span><i class="k-lit"></i>Seen just now</span><span><i class="k-dark"></i>Not seen lately</span><span><i class="k-live"></i>In view</span><span><i class="k-mem"></i>Remembered</span></div>
+      </div>
+    </div>
+    <div class="side panel">
+      <div class="cam"><canvas id="cam" role="img" aria-label="Simulated drone camera picture"></canvas><div id="nocam" hidden></div></div>
+      <div class="pad"><p id="caption"></p><dl id="tele"></dl><div id="next"></div></div>
+    </div>
+    <div class="alerts panel"><div class="alerts-in"><h2>Alerts <span id="acount"></span></h2><ol id="alerts"></ol></div></div>
+  </div>
+  <div class="two">
+    <div class="ledger panel"><div class="ledger-head"><h2>When each zone was watched</h2><div class="seg" role="group" aria-label="Time window"><button data-w="86400" aria-pressed="true">Day</button><button data-w="10800" aria-pressed="false">3 hours</button><button data-w="1800" aria-pressed="false">30 min</button></div><p id="share"></p></div>
+      <canvas id="ledger" role="slider" aria-label="Time of day. Use the arrow keys to move." aria-valuemin="0" aria-valuemax="86399" tabindex="0"></canvas>
+      <div class="key"><span><i class="k-seen"></i>Zone in view</span><span><i class="k-air"></i>Drone in the air</span><span><i class="k-off"></i>Charging</span><span><i class="k-box"></i>Alert</span></div></div>
+    <div class="logs panel"><h2>Log</h2><ol id="log" tabindex="0" aria-label="Log, newest first"></ol></div>
+  </div>
+</section>
+
+<section id="v-frames" hidden>
+  <h1>Every frame, searchable by time, object or words</h1>
+  <form id="ff" class="filters"><label>Object <select id="f-obj"></select></label><label>Colour <select id="f-col"></select></label><label>Zone <select id="f-zone"></select></label><label>From <input id="f-from" type="time" value="00:00"></label><label>To <input id="f-to" type="time" value="23:59"></label><label>Words <input id="f-text" type="search" placeholder="smoke, hoodie…"></label></form>
+  <p id="f-count" role="status"></p><div id="grid" class="grid"></div><button id="more" hidden>Show more</button>
+  <details><summary>The SQL behind this search</summary><pre id="f-sql"></pre></details>
+</section>
+
+<section id="v-ask" hidden>
+  <h1>Ask about the day</h1><p class="lead">It answers yes, no, probably, or "I can't say, I wasn't looking". Follow-ups like "what about the garage?" work too.</p>
+  <form id="askf"><input id="q" autocomplete="off" aria-label="Your question" placeholder="Was anyone at the main gate at 00:04?"><button class="solid">Ask</button></form>
+  <div id="sugg" class="chips"></div><div id="answers" aria-live="polite"></div>
+</section>
+
+<section id="v-video" hidden>
+  <h1>The same idea on real footage</h1><p id="vsum" class="lead"></p>
+  <div class="deck vid"><div><div class="player"><video id="vid" muted playsinline controls preload="metadata"><source src="./carpark.webm" type="video/webm"><source src="./carpark.mp4" type="video/mp4"></video><canvas id="over"></canvas></div><canvas id="lanes" role="img" aria-label="When each object was in view. The list of what it saw has the same times."></canvas><p id="vcap"></p>
+    <div class="row"><button id="live">Run the detector in this browser</button><label class="file">Use your own clip<input id="own" type="file" accept="video/*"></label><button id="stock" hidden>Back to the sample clip</button></div><p id="vstat" class="small" role="status"></p></div>
+  <div><h2>What it saw</h2><ol id="vlog"></ol><form id="vaskf"><input id="vq" autocomplete="off" aria-label="Question about the clip" placeholder="Did the bicycle come back?"><button class="solid">Ask</button></form><div id="vans" aria-live="polite"></div></div></div>
+  <div id="models"></div>
+  <p class="small">Clip: person-bicycle-car-detection, Intel IoT DevKit sample videos, CC BY 4.0. The descriptions under the player were written by Claude from the frames, offline. The boxes, tracks and log come from the detector.</p>
+</section>
+
+<section id="v-try" hidden>
+  <h1 tabindex="-1">Change something and watch it react</h1>
+  <p id="changed" class="notice" hidden><span></span><button id="reset" type="button">Reset to the original day</button></p>
+  <div class="three">
+    <form id="drop"><h2>Drop someone on the site</h2><p>The whole day is flown again with them in it.</p><label>Who <select id="d-who"><option value="dark hoodie">Person in a dark hoodie</option><option value="red jacket">Person in a red jacket</option><option value="green jacket">Person in a green jacket</option><option value="hi-vis vest">Guard in a hi-vis vest</option></select></label><label>Doing <select id="d-act"><option value="standing">Standing around</option><option value="lying">Lying on the ground</option><option value="climbing">Climbing the fence</option></select></label><label>Where <select id="d-zone"></select></label><label>From <input id="d-t" type="time" value="04:40"></label><label>For how many minutes <select id="d-min"><option>2</option><option>5</option><option selected>10</option><option>20</option></select></label><button class="solid">Fly the day again</button><p id="d-out" role="status"></p></form>
+    <form id="rules"><h2>Edit the rules</h2><p>Rules are data, not code. Change one and the day is replayed.</p><div id="rlist"></div><button class="solid">Replay with these rules</button><p id="r-out" role="status"></p></form>
+    <form id="typed"><h2>Type your own frames</h2><p>One per line: time, place, what the camera sees. The drone holds each view for 15 seconds.</p><textarea id="t-in" rows="9" spellcheck="false"></textarea><div class="chips" id="t-ex"></div><button class="solid">Run these frames</button><div id="t-out" role="status"></div></form>
+  </div>
+</section>
+
+<section id="v-results" hidden><div id="res"></div></section>
+</main>
+<footer><p>Prototype. The day, the site and the people in it are simulated. The camera picture on the Patrol page is drawn from the simulation.</p></footer>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+ "fixed": {
+  "main_gate": {
+   "median": 240,
+   "p90": 1490,
+   "looks": 49
+  },
+  "access_road": {
+   "median": 235,
+   "p90": 1485,
+   "looks": 48
+  },
+  "garage": {
+   "median": 235,
+   "p90": 1240,
+   "looks": 56
+  },
+  "car_park": {
+   "median": 235,
+   "p90": 1485,
+   "looks": 49
+  },
+  "loading_dock": {
+   "median": 240,
+   "p90": 1490,
+   "looks": 49
+  },
+  "south_yard": {
+   "median": 235,
+   "p90": 1485,
+   "looks": 49
+  },
+  "east_fence": {
+   "median": 235,
+   "p90": 1485,
+   "looks": 49
+  },
+  "fuel_store": {
+   "median": 240,
+   "p90": 1490,
+   "looks": 49
+  },
+  "north_yard": {
+   "median": 240,
+   "p90": 1490,
+   "looks": 49
+  }
+ },
+ "oldest": {
+  "main_gate": {
+   "median": 265,
+   "p90": 1505,
+   "looks": 44
+  },
+  "access_road": {
+   "median": 220,
+   "p90": 220,
+   "looks": 88
+  },
+  "garage": {
+   "median": 260,
+   "p90": 1500,
+   "looks": 45
+  },
+  "car_park": {
+   "median": 260,
+   "p90": 1500,
+   "looks": 45
+  },
+  "loading_dock": {
+   "median": 265,
+   "p90": 1505,
+   "looks": 45
+  },
+  "south_yard": {
+   "median": 260,
+   "p90": 1500,
+   "looks": 45
+  },
+  "east_fence": {
+   "median": 260,
+   "p90": 1500,
+   "looks": 45
+  },
+  "fuel_store": {
+   "median": 265,
+   "p90": 1505,
+   "looks": 45
+  },
+  "north_yard": {
+   "median": 265,
+   "p90": 1500,
+   "looks": 44
+  }
+ },
+ "agent": {
+  "main_gate": {
+   "median": 200,
+   "p90": 1275,
+   "looks": 62
+  },
+  "access_road": {
+   "median": 280,
+   "p90": 1435,
+   "looks": 45
+  },
+  "garage": {
+   "median": 360,
+   "p90": 1635,
+   "looks": 36
+  },
+  "car_park": {
+   "median": 265,
+   "p90": 1445,
+   "looks": 44
+  },
+  "loading_dock": {
+   "median": 260,
+   "p90": 1440,
+   "looks": 48
+  },
+  "south_yard": {
+   "median": 285,
+   "p90": 1440,
+   "looks": 43
+  },
+  "east_fence": {
+   "median": 235,
+   "p90": 1440,
+   "looks": 58
+  },
+  "fuel_store": {
+   "median": 210,
+   "p90": 1435,
+   "looks": 58
+  },
+  "north_yard": {
+   "median": 455,
+   "p90": 1820,
+   "looks": 24
+  }
+ }
+}

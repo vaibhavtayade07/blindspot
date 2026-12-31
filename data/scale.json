@@ -1,0 +1,39 @@
+{
+ "framesPerSecond": 121608,
+ "buildDayMs": 170,
+ "sizes": [
+  {
+   "days": 1,
+   "frames": 9627,
+   "mb": 3,
+   "lat": {
+    "frames in a 5 minute window": 0.36,
+    "every blue truck frame, one day": 0.24,
+    "people in one zone overnight": 0.11,
+    "text search for smoke, first 50": 0.1
+   }
+  },
+  {
+   "days": 10,
+   "frames": 96270,
+   "mb": 26,
+   "lat": {
+    "frames in a 5 minute window": 0.22,
+    "every blue truck frame, one day": 0.18,
+    "people in one zone overnight": 0.06,
+    "text search for smoke, first 50": 0.09
+   }
+  },
+  {
+   "days": 50,
+   "frames": 481350,
+   "mb": 130,
+   "lat": {
+    "frames in a 5 minute window": 0.15,
+    "every blue truck frame, one day": 0.15,
+    "people in one zone overnight": 0.06,
+    "text search for smoke, first 50": 0.08
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "fixed|per-frame": {
+  "truth": 399,
+  "found": 0,
+  "false": 0,
+  "precision": 0,
+  "recall": 0,
+  "f1": 0,
+  "seeable": 120,
+  "recallSeen": 0,
+  "medianDelay": null
+ },
+ "fixed|timeout": {
+  "truth": 399,
+  "found": 124,
+  "false": 32,
+  "precision": 0.795,
+  "recall": 0.311,
+  "f1": 0.447,
+  "seeable": 120,
+  "recallSeen": 0.975,
+  "medianDelay": 309.7497144341469
+ },
+ "fixed|coverage-aware": {
+  "truth": 399,
+  "found": 116,
+  "false": 25,
+  "precision": 0.823,
+  "recall": 0.291,
+  "f1": 0.43,
+  "seeable": 120,
+  "recallSeen": 0.917,
+  "medianDelay": 319.13807570934296
+ },
+ "oldest|per-frame": {
+  "truth": 399,
+  "found": 0,
+  "false": 0,
+  "precision": 0,
+  "recall": 0,
+  "f1": 0,
+  "seeable": 103,
+  "recallSeen": 0,
+  "medianDelay": null
+ },
+ "oldest|timeout": {
+  "truth": 399,
+  "found": 114,
+  "false": 25,
+  "precision": 0.82,
+  "recall": 0.286,
+  "f1": 0.424,
+  "seeable": 103,
+  "recallSeen": 0.99,
+  "medianDelay": 348.2612007856369
+ },
+ "oldest|coverage-aware": {
+  "truth": 399,
+  "found": 104,
+  "false": 12,
+  "precision": 0.897,
+  "recall": 0.261,
+  "f1": 0.404,
+  "seeable": 103,
+  "recallSeen": 0.942,
+  "medianDelay": 356.8786984682083
+ },
+ "agent|per-frame": {
+  "truth": 399,
+  "found": 0,
+  "false": 0,
+  "precision": 0,
+  "recall": 0,
+  "f1": 0,
+  "seeable": 190,
+  "recallSeen": 0,
+  "medianDelay": null
+ },
+ "agent|timeout": {
+  "truth": 399,
+  "found": 189,
+  "false": 50,
+  "precision": 0.791,
+  "recall": 0.474,
+  "f1": 0.592,
+  "seeable": 190,
+  "recallSeen": 0.968,
+  "medianDelay": 137.50050842761993
+ },
+ "agent|coverage-aware": {
+  "truth": 399,
+  "found": 179,
+  "false": 5,
+  "precision": 0.973,
+  "recall": 0.449,
+  "f1": 0.614,
+  "seeable": 190,
+  "recallSeen": 0.937,
+  "medianDelay": 147.98347264528275
+ }
+}

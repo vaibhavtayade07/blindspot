@@ -1,0 +1,5 @@
+{"total":31,"note":"31 objects marked by hand (by Claude) in 54 frames, one per second. Score threshold 0.2. False boxes: 14 for SSD MobileNet, 1 for each other whole-frame run, 0 with zoom. This is one short clip, so read it as a direction and not a benchmark.","rows":[
+{"name":"SSD MobileNet v2, whole frame","hit":7,"false":14,"ms":74,"mb":11.3},
+{"name":"EfficientDet-Lite0, whole frame","hit":11,"false":1,"ms":80,"mb":4.6},
+{"name":"EfficientDet-Lite2, whole frame","hit":20,"false":1,"ms":308,"mb":23.1},
+{"name":"EfficientDet-Lite0, motion then zoom","hit":30,"false":0,"ms":83,"mb":4.6,"us":true}]}

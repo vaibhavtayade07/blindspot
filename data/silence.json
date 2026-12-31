@@ -1,0 +1,15 @@
+{
+ "asked": 11600,
+ "plain": {
+  "right": 6511,
+  "wrongNo": 5089,
+  "wrongYes": 0
+ },
+ "ours": {
+  "right": 1498,
+  "wrongNo": 29,
+  "wrongYes": 0,
+  "unsure": 10073,
+  "likely": 485
+ }
+}
